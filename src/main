@@ -1,0 +1,17 @@
+// Main entrypoint for the Zero Copy Packet Filter in Java
+#include <iostream>
+#include "include/packet_filter.h"
+
+int main(int argc, char* argv[]) {
+    if (argc != 2) {
+        std::cerr << "Usage: ./zcpf <input_file_path>" << std::endl;
+        return 1;
+    }
+
+    std::string inputFilePath = argv[1];
+
+    PacketFilter packetFilter;
+    packetFilter.processFile(inputFilePath);
+
+    return 0;
+}

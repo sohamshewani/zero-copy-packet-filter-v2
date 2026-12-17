@@ -1,0 +1,12 @@
+#!/bin/bash
+
+# Test Runner for Zero Copy Packet Filter in Java
+
+# Compile the project
+make
+
+# Run unit tests
+make test
+
+# Run integration tests
+make integration-test
